@@ -1,28 +1,42 @@
 /* Thanks to https://blog.logrocket.com/responsive-image-gallery-css-flexbox/ */
 
-/* Responsive image gallery rules begin*/
-
-.image-gallery {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+/* Safari only for now styling */
+@supports (display: grid-lanes) and (font: -apple-system-body) and
+  (-webkit-appearance: none) {
+  .safari-only {
+    display: grid-lanes;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
 }
 
-.image-gallery > li {
-  flex: 1 1 auto; /* or flex: auto; */
-  height: 300px;
-  position: relative;
-}
+/* Not Safari kludge */
+@supports not (display: grid-lanes) {
+  .image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
 
-.image-gallery::after {
-  content: '';
-  flex-grow: 10;
+  .image-gallery > li {
+    flex: 1 1 auto; /* or flex: auto; */
+    height: 300px;
+    position: relative;
+  }
+
+  .image-gallery::after {
+    content: '';
+    flex-grow: 10;
+  }
+
+  .image-gallery li img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    vertical-align: middle;
+  }
 }
 
 .image-gallery li img {
-  object-fit: cover;
-  width: 100%;
-  height: 100%;
-  vertical-align: middle;
   border-radius: 5px;
 }
