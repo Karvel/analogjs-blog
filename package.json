@@ -1,6 +1,6 @@
 {
   "name": "analogjs-blog",
-  "version": "1.8.9",
+  "version": "1.8.10",
   "author": "Elanna Grossman <elanna.grossman@gmail.com>",
   "license": "MIT",
   "type": "module",
@@ -57,6 +57,7 @@
     "dompurify": "^3.2.6",
     "feed": "^5.0.1",
     "front-matter": "^4.0.2",
+    "hastscript": "^9.0.1",
     "isomorphic-dompurify": "^2.25.0",
     "marked": "^15.0.7",
     "marked-gfm-heading-id": "^4.1.1",
