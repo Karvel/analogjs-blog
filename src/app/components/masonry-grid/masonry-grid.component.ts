@@ -25,7 +25,7 @@ import { FlickrService } from '@services/api/flickr.service';
     @if (photos$ | async; as photos) {
       <div>
         <div class="pt-5">
-          Here is random sampling some of my favorite photos:
+          Here is random sampling of some of my favorite photos:
         </div>
         <ul class="image-gallery list-none safari-only">
           @for (photo of photos; track photo.id) {
