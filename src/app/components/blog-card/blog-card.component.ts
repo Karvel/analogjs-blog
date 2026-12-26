@@ -74,7 +74,7 @@ import { getMonth } from '@utils/get-month';
         <div class="relative sm:w-80 sm:min-w-[20rem] sm:h-52">
           @if (showSkeleton()) {
             <app-skeleton-card
-              class="rounded-md absolute min-w-full h-full"
+              class="rounded-sm absolute min-w-full h-full"
               height="100%"
               maxWidth="100%"
               [width]="isSmallScreen ? '' : '320px'"
@@ -95,7 +95,7 @@ import { getMonth } from '@utils/get-month';
                   }"
                   (load)="onLoad()"
                   appReplaceBrokenImage
-                  class="sm:max-w-xs rounded-md w-full h-full object-cover object-center"
+                  class="sm:max-w-xs rounded-sm w-full h-full object-cover object-center"
                   priority
                 />
               </span>
@@ -113,7 +113,7 @@ import { getMonth } from '@utils/get-month';
                   }"
                   (load)="onLoad()"
                   appReplaceBrokenImage
-                  class="sm:max-w-xs rounded-md w-full h-full object-cover object-center"
+                  class="sm:max-w-xs rounded-sm w-full h-full object-cover object-center"
                 />
               </span>
             }

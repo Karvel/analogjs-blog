@@ -72,7 +72,7 @@ export const metaTagList: MetaDefinition[] = [
             >
               @if (showSkeleton()) {
                 <app-skeleton-card
-                  class="rounded-md absolute min-w-full h-full"
+                  class="rounded-sm absolute min-w-full h-full"
                   height="100%"
                   maxWidth="100%"
                   width="100%"

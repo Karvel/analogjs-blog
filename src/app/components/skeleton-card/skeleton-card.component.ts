@@ -6,7 +6,7 @@ import { Component, Input } from '@angular/core';
   imports: [CommonModule],
   template: `
     <div
-      class="rounded-md animate-pulse bg-no-repeat bg-neutral-300 dark:bg-neutral-700"
+      class="rounded-sm animate-pulse bg-no-repeat bg-neutral-300 dark:bg-neutral-700"
       aria="Loading placeholder"
       [ngStyle]="{ height, maxWidth, width }"
     ></div>
