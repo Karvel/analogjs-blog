@@ -11,7 +11,7 @@ import { getCategoryFromLabel } from '@utils/get-category-from-label';
   imports: [NgClass, RouterLink, TitleCasePipe],
   template: `
     <a
-      class="my-1 py-1 px-3 !no-underline rounded-full inline-block !font-semibold text-xs"
+      class="my-1 py-1 px-3 !no-underline rounded-sm inline-block !font-semibold text-xs"
       [ngClass]="getColors(this.label)"
       [routerLink]="[route, slug]"
     >

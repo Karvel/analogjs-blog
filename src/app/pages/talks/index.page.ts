@@ -87,7 +87,7 @@ export const metaTagList: MetaDefinition[] = [
                     <div class="relative sm:w-80 sm:min-w-[20rem] sm:h-52">
                       @if (showSkeleton()) {
                         <app-skeleton-card
-                          class="rounded-md absolute min-w-full h-full"
+                          class="rounded-sm absolute min-w-full h-full"
                           height="100%"
                           maxWidth="100%"
                           [width]="isSmallScreen ? '' : '320px'"
@@ -104,7 +104,7 @@ export const metaTagList: MetaDefinition[] = [
                           }"
                           (load)="onLoad()"
                           appReplaceBrokenImage
-                          class="sm:max-w-xs rounded-md sm:w-full sm:h-full sm:object-cover sm:object-center"
+                          class="sm:max-w-xs rounded-sm sm:w-full sm:h-full sm:object-cover sm:object-center"
                           priority
                         />
                       } @else {
@@ -118,7 +118,7 @@ export const metaTagList: MetaDefinition[] = [
                           }"
                           (load)="onLoad()"
                           appReplaceBrokenImage
-                          class="sm:max-w-xs rounded-md sm:w-full sm:h-full sm:object-cover sm:object-center"
+                          class="sm:max-w-xs rounded-sm sm:w-full sm:h-full sm:object-cover sm:object-center"
                           loading="lazy"
                         />
                       }

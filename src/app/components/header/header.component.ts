@@ -46,7 +46,7 @@ import { ThemeService } from '@services/theme.service';
         <button
           data-collapse-toggle="navbar-default"
           type="button"
-          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm !border-gray-300 dark:!bg-sky-800 !text-gray-500 rounded-lg md:!hidden hover:!bg-sky-200 focus:!bg-sky-200 active:!bg-sky-200 !focus:!outline-hidden focus:!ring-2 !bg-transparent focus:!ring-gray-400 dark:!text-gray-400 dark:hover:!bg-sky-900 dark:focus:!bg-sky-900 dark:active:!bg-sky-900 dark:focus:!ring-gray-600"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm !border-gray-300 dark:!bg-sky-800 !text-gray-500 rounded-sm md:!hidden hover:!bg-sky-200 focus:!bg-sky-200 active:!bg-sky-200 !focus:!outline-hidden focus:!ring-2 !bg-transparent focus:!ring-gray-400 dark:!text-gray-400 dark:hover:!bg-sky-900 dark:focus:!bg-sky-900 dark:active:!bg-sky-900 dark:focus:!ring-gray-600"
           aria-controls="navbar-default"
           aria-expanded="false"
           (click)="toggleNavbar()"
@@ -75,7 +75,7 @@ import { ThemeService } from '@services/theme.service';
           id="navbar-default"
         >
           <ul
-            class="font-medium flex flex-col md:p-0 mt-4 items-end !rounded-lg md:flex-row md:items-center md:space-x-8 md:mt-0 md:!bg-[#829ab3] dark:!bg-sky-800 md:dark:!bg-sky-800 dark:!border-sky-800"
+            class="font-medium flex flex-col md:p-0 mt-4 items-end !rounded-sm md:flex-row md:items-center md:space-x-8 md:mt-0 md:!bg-[#829ab3] dark:!bg-sky-800 md:dark:!bg-sky-800 dark:!border-sky-800"
           >
             @for (link of linkList; track link.label) {
               <li>

@@ -83,7 +83,7 @@ import { splitTagStringIntoTagArray } from '@utils/split-tag-string-into-array';
                         post.attributes.cover_image_title) ??
                       'Post Cover Image'
                     "
-                    class="w-full max-w-full rounded-md"
+                    class="w-full max-w-full rounded-sm"
                     height="615"
                     width="800"
                     priority
