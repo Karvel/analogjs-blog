@@ -45,14 +45,14 @@ export const metaTagList: MetaDefinition[] = [
         <div class="flex-1">
           <div
             class="relative mx-auto [@media(min-width:430px)]:max-h-[32rem] [@media(min-width:430px)]:w-96"
-            >
+          >
             @if (showSkeleton()) {
               <app-skeleton-card
-                class="rounded-md absolute min-w-full h-full"
+                class="rounded-sm absolute min-w-full h-full"
                 height="100%"
                 maxWidth="100%"
                 width="100%"
-                />
+              />
             }
             <img
               [ngStyle]="{
@@ -60,17 +60,17 @@ export const metaTagList: MetaDefinition[] = [
               }"
               (load)="onLoad()"
               src="images/self/me.jpg"
-              class="rounded-md"
+              class="rounded-sm"
               alt="Me in Norway"
               priority
-              />
+            />
           </div>
           @if (about$ | async; as about) {
             <div>
               <analog-markdown
                 class="prose dark:prose-invert prose-code:before:hidden prose-code:after:hidden"
                 [content]="about.content"
-                />
+              />
             </div>
           }
           @if (version) {
@@ -81,13 +81,13 @@ export const metaTagList: MetaDefinition[] = [
                 target="_blank"
                 rel="noopener"
                 >v{{ version }}</a
-                >
-              </div>
-            }
-          </div>
+              >
+            </div>
+          }
         </div>
       </div>
-    `,
+    </div>
+  `,
 })
 export default class IndexPageComponent {
   public showSkeleton: WritableSignal<boolean> = signal(true);

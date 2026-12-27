@@ -14,7 +14,7 @@ import { PhotosetListItem } from '@models/flickr';
       <div class="relative">
         @if (showSkeleton()) {
           <app-skeleton-card
-            class="rounded-md absolute min-w-full h-full"
+            class="rounded-sm absolute min-w-full h-full"
             height="100%"
             maxWidth="100%"
             width=""
@@ -41,7 +41,7 @@ import { PhotosetListItem } from '@models/flickr';
             (load)="onLoad()"
             [alt]="photo.description._content"
             appReplaceBrokenImage
-            class="w-full h-full rounded-md object-cover"
+            class="w-full h-full rounded-sm object-cover"
           />
           <div
             class="absolute top-0 left-0 right-0 bottom-0 flex flex-col justify-end p-4"
